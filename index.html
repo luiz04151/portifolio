@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfólio • Luiz Henrique</title>
+
+  <!-- Google Fonts (necessita internet) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Arquivo CSS externo -->
+  <style>
+    /* ============================
+   ESTILOS GERAIS
+   ============================ */
+
+/* Define o estilo geral do corpo da página */
+body {
+  font-family: Arial, Helvetica, sans-serif; /* Define a fonte principal do texto */
+  margin: 0; /* Remove margens padrão do navegador */
+  padding: 0;
+  background-color: #f2f4ff; /* Define uma cor de fundo clara para o site */
+  color: #333; /* Define a cor padrão do texto (cinza escuro) */
+}
+
+/* ============================
+   CABEÇALHO
+   ============================ */
+
+/* Estilo geral do cabeçalho do site */
+.site-header {
+  background: linear-gradient(90deg, #4f46e5, #7c3aed); /* Cria um degradê horizontal de roxo e lilás */
+  color: white; /* Define a cor do texto como branca */
+  padding: 20px; /* Adiciona espaçamento interno */
+}
+
+/* Container interno do cabeçalho */
+.header-inner {
+  display: flex; /* Usa flexbox para alinhar elementos na horizontal */
+  justify-content: space-between; /* Espaça os elementos nas extremidades (esquerda e direita) */
+  align-items: center; /* Centraliza verticalmente os elementos */
+}
+
+/* Título principal da marca (nome do site) */
+.brand h1 {
+  margin: 0; /* Remove a margem padrão do título */
+  font-size: 24px; /* Define o tamanho da fonte */
+}
+
+
+/* Subtítulo da marca (descrição abaixo do nome) */
+.brand .subtitle {
+  margin: 0; /* Remove margens padrão */
+  font-size: 14px; /* Define tamanho menor para o subtítulo */
+}
+
+/* MENU DE NAVEGAÇÃO */
+
+/* Define o estilo da lista principal de links do menu */
+.main-nav ul {
+  list-style: none; /* Remove os marcadores de lista */
+  margin: 0; /* Remove margens padrão */
+  padding: 0; /* Remove espaçamento interno padrão */
+  display: flex; /* Alinha os itens do menu na horizontal */
+}
+
+/* Define o espaçamento entre os itens da lista */
+.main-nav li {
+  margin-left: 15px; /* Cria espaço entre os links */
+}
+
+/* Estilo dos links do menu */
+.main-nav a {
+  color: white; /* Define cor do texto dos links como branca */
+  text-decoration: none; /* Remove o sublinhado padrão */
+  font-weight: bold; /* Deixa o texto em negrito */
+}
+
+/* Efeito visual quando o mouse passa sobre o link */
+.main-nav a:hover {
+  text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+/* ============================
+   APRESENTAÇÃO (HERO)
+   ============================ */
+
+/* Define o estilo da seção de destaque inicial (hero) */
+.hero {
+  display: flex; /* Usa flexbox para alinhar elementos lado a lado */
+  align-items: center; /* Centraliza verticalmente os elementos dentro da seção */
+  justify-content: center; /* Centraliza horizontalmente o conteúdo */
+  gap: 20px; /* Define um espaço de 20px entre os elementos (texto e imagem) */
+  padding: 50px 20px; /* Adiciona espaçamento interno (50px acima/abaixo e 20px nas laterais) */
+  background: linear-gradient(135deg, #4f46e5, #9333ea); /* Cria um fundo em degradê diagonal */
+  color: white; /* Define a cor do texto como branca */
+}
+
+/* Define o estilo da imagem de perfil dentro da seção hero */
+.foto-perfil {
+  width: 130px; /* Largura da imagem */
+  height: 130px; /* Altura da imagem */
+  border-radius: 50%; /* Deixa a imagem totalmente circular */
+  border: 4px solid white; /* Adiciona uma borda branca de 4px */
+}
+
+/* Estilo do título principal dentro do texto da hero */
+.hero-text h2 {
+  margin: 0; /* Remove margens padrão do título */
+  font-size: 24px; /* Define o tamanho da fonte */
+}
+
+/* Estilo do parágrafo descritivo dentro da hero */
+.hero-text p {
+  margin-top: 5px; /* Cria um pequeno espaço acima do parágrafo */
+  color: #e5e5e5; /* Define uma cor de texto mais clara que o branco */
+}
+
+/* ============================
+   SEÇÃO SOBRE
+   ============================ */
+
+/* Define o estilo geral da seção "Sobre" */
+.sobre {
+  max-width: 900px; /* Limita a largura máxima da seção a 900px */
+  margin: 40px auto; /* Adiciona 40px de espaçamento vertical e centraliza horizontalmente */
+  padding: 30px 20px; /* Adiciona espaçamento interno (30px em cima/baixo e 20px nas laterais) */
+  background-color: white; /* Define o fundo branco para destacar o conteúdo */
+  border-radius: 10px; /* Arredonda levemente os cantos da seção */
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.1); /* Adiciona uma sombra suave ao redor da caixa */
+}
+
+/* Define o estilo do título dentro da seção "Sobre" */
+.sobre h2 {
+  margin-top: 0; /* Remove o espaço superior do título */
+  color: #4f46e5; /* Define a cor do texto como roxo */
+}
+
+/* ============================
+   SEÇÃO DE PROJETOS
+   ============================ */
+
+/* Define o estilo geral da seção que mostra os projetos */
+.projetos {
+  padding: 40px 20px; /* Adiciona espaçamento interno (40px vertical e 20px lateral) */
+  background: linear-gradient(135deg, #6366f1, #8b5cf6); /* Cria um fundo em degradê azul e roxo */
+  color: white; /* Define a cor do texto como branca */
+  text-align: center; /* Centraliza todo o conteúdo dentro da seção */
+}
+
+/* Define o estilo do título da seção de projetos */
+.projetos h2 {
+  color: white; /* Garante que o título fique branco, destacando-se no fundo */
+}
+
+/* Container que agrupa todos os cards de projetos */
+.projetos-container {
+  display: flex; /* Usa o flexbox para organizar os cards lado a lado */
+  justify-content: center; /* Centraliza os cards horizontalmente */
+  flex-wrap: wrap; /* Permite que os cards quebrem linha caso não caibam em uma só */
+  gap: 20px; /* Define um espaçamento de 20px entre os cards */
+  margin-top: 25px; /* Cria um espaço entre o título e os cards */
+}
+
+/* Cada card de projeto individual */
+.projeto {
+  background-color: white; /* Define fundo branco para o card */
+  color: #333; /* Define cor do texto em cinza escuro */
+  border-radius: 10px; /* Arredonda os cantos do card */
+  width: 280px; /* Define largura fixa de 280px */
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.1); /* Adiciona sombra leve para destacar o card */
+  position: relative; /* Necessário para posicionar elementos filhos absolutos (como o badge) */
+  overflow: hidden; /* Impede que conteúdos internos ultrapassem o limite do card */
+  transition: transform 0.2s; /* Cria uma animação suave quando o card é transformado */
+}
+
+/* Efeito de movimento quando o usuário passa o mouse sobre o card */
+.projeto:hover {
+  transform: translateY(-5px); /* Move o card levemente para cima (efeito de destaque) */
+}
+
+/* Estiliza a imagem que aparece no topo do card */
+.projeto img {
+  width: 100%; /* Faz a imagem ocupar toda a largura do card */
+  height: 150px; /* Define altura fixa da imagem */
+  border-top-left-radius: 10px; /* Arredonda o canto superior esquerdo da imagem */
+  border-top-right-radius: 10px; /* Arredonda o canto superior direito da imagem */
+}
+
+/* Estilo do título dentro de cada card de projeto */
+.projeto h3 {
+  margin: 10px 0 5px 0; /* Adiciona espaçamento superior e inferior controlado */
+  color: #4f46e5; /* Define cor roxa para destacar o nome do projeto */
+}
+
+/* Estilo do parágrafo descritivo dentro do card */
+.projeto p {
+  color: #555; /* Define cor cinza média para o texto */
+  font-size: 14px; /* Define tamanho menor para o texto descritivo */
+  padding: 0 10px 15px 10px; /* Adiciona espaçamento interno ao redor do texto */
+}
+
+/* Badge “Mais procurado” que aparece no canto superior do card */
+.badge {
+  position: absolute; /* Posiciona o elemento livremente dentro do card */
+  top: 10px; /* Define distância de 10px do topo do card */
+  left: 10px; /* Define distância de 10px da esquerda */
+  background: linear-gradient(90deg, #4f46e5, #9333ea); /* Cria um fundo em degradê roxo */
+  color: white; /* Deixa o texto branco */
+  padding: 5px 10px; /* Adiciona espaçamento interno no texto */
+  font-size: 12px; /* Define tamanho pequeno para o texto */
+  font-weight: bold; /* Deixa o texto em negrito */
+  border-radius: 20px; /* Arredonda completamente os cantos (formato de pílula) */
+  box-shadow: 1px 2px 6px rgba(0,0,0,0.2); /* Cria uma leve sombra sob o badge */
+}
+
+/* ============================
+   CONTATO
+   ============================ */
+
+/* Define o estilo da seção de contato */
+.contato {
+  background-color: white; /* Define o fundo branco para destacar do restante do site */
+  text-align: center; /* Centraliza todo o conteúdo (título e texto) */
+  padding: 40px 20px; /* Cria espaçamento interno em todas as direções */
+  margin-top: 40px; /* Afasta a seção de contato da seção anterior */
+  border-radius: 10px; /* Arredonda os cantos da seção */
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.1); /* Adiciona uma sombra leve ao redor */
+}
+
+/* Estilo do título da seção de contato */
+.contato h2 {
+  color: #4f46e5; /* Define a cor do título em roxo para manter a identidade visual */
+}
+
+/* ============================
+   RODAPÉ
+   ============================ */
+
+/* Define o estilo do rodapé do site */
+.site-footer {
+  background: linear-gradient(90deg, #4f46e5, #7c3aed); /* Cria fundo em degradê roxo e azul */
+  color: #e5e5e5; /* Define o texto em tom cinza claro */
+  text-align: center; /* Centraliza o texto no rodapé */
+  padding: 10px; /* Adiciona espaçamento interno */
+}
+
+/* ============================
+   BOTÃO FIXO
+   ============================ */
+
+/* Botão flutuante de contato no canto inferior direito */
+.btn-contato {
+  position: fixed; /* Mantém o botão fixo na tela mesmo ao rolar a página */
+  right: 20px; /* Define a distância de 20px da borda direita */
+  bottom: 20px; /* Define a distância de 20px da borda inferior */
+  background: linear-gradient(90deg, #4f46e5, #9333ea); /* Cria um degradê de azul e roxo */
+  color: white; /* Define a cor do texto como branca */
+  padding: 10px 20px; /* Cria espaçamento interno para aumentar o tamanho do botão */
+  border-radius: 25px; /* Arredonda o botão completamente (formato de pílula) */
+  text-decoration: none; /* Remove qualquer sublinhado no texto do link */
+  font-weight: bold; /* Deixa o texto em negrito para melhor destaque */
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.3); /* Cria uma sombra forte para parecer elevado */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Adiciona transição suave no tamanho e na sombra */
+}
+
+/* Efeito ao passar o mouse sobre o botão */
+.btn-contato:hover {
+  transform: scale(1.1); /* Aumenta o tamanho do botão em 10% para dar destaque */
+  box-shadow: 3px 4px 15px rgba(0, 0, 0, 0.4); /* Intensifica a sombra para realçar o botão */
+}
+
+/* muenu hamburguer */
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+.menu-toggle img {
+  width: 32px;
+  height: 32px;
+}
+
+/* ============================
+   RESPONSIVIDADE - CELULAR
+   ============================ */
+
+@media (max-width: 768px) {
+
+  /* HEADER */
+  .header-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+   .main-nav {
+    display: none;
+    width: 100%;
+  }
+
+  .main-nav.active {
+    display: block;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 10px;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .main-nav li {
+    margin-left: 0;
+  }
+
+  /* HERO */
+  .hero {
+    flex-direction: column;
+    padding: 40px 15px;
+    text-align: center;
+  }
+
+  .foto-perfil {
+    width: 110px;
+    height: 110px;
+  }
+
+  .hero-text h2 {
+    font-size: 22px;
+  }
+
+  .hero-text p {
+    font-size: 15px;
+  }
+
+  /* SOBRE */
+  .sobre {
+    margin: 20px 10px;
+    padding: 20px 15px;
+  }
+
+  /* PROJETOS */
+  .projetos-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .projeto {
+    width: 90%;
+    max-width: 320px;
+  }
+
+  .projeto img {
+    height: auto;
+  }
+
+  /* CONTATO */
+  .contato {
+    margin: 20px 10px;
+    padding: 30px 15px;
+  }
+
+  /* BOTÃO FIXO */
+  .btn-contato {
+    padding: 10px 16px;
+    font-size: 14px;
+    bottom: 15px;
+    right: 15px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <!-- HEADER: cabeçalho semântico com navegação -->
+  <header class="site-header">
+    <div class="header-inner">
+      <!-- Nome / Marca -->
+      <div class="brand">
+        <h1>Luiz Henrique</h1>
+        <p class="subtitle">Desenvolvedor Web | Estudante</p>
+      </div>
+
+       <div id="menu-toggle" class="menu-toggle" aria-label="Alternar menu de navegação">
+        <img src="https://lh3.googleusercontent.com/pw/AP1GczMPRSkjCeMzdsosAIOI9NA2KC8kc5dIKQ7Xqds9bX81L6hmgyScB-uaf9TdrQnkANsNS5vHCiS0qJvS-J1ObJP7gDy1xo5y8Uu5iUAavyCQaWZpZYF7=s50-p-k" alt="Ícone de menu hamburguer">
+      </div>
+
+      <!-- Navegação principal -->
+      
+        <nav class="main-nav" id="menu">
+  <ul>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#projetos">Projetos</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+</nav>
+
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN: conteúdo principal -->
+  <main>
+    <!-- HERO / Apresentação -->
+    <section class="hero">
+      <!-- foto do perfil (colocar em img/perfil.jpg) -->
+      <img src="https://lh3.googleusercontent.com/pw/AP1GczP1N89qON8KMPOzqd77Nfd_3Ae_pXKSRCSXIJBT9NiqBtZn0nSVHcXJaO-C7REp3vfIn22ppDi7d3jOIYOflxcmUkYjDvo1tWGodEg20-AFPVb4HrOo=w2400" alt="Foto do perfil" class="foto-perfil">
+
+      <div class="hero-text">
+        <h2>Olá, eu sou Luiz Henrique</h2>
+        <p>Crio interfaces simples e funcionais com HTML e CSS. Aqui estão alguns dos meus trabalhos.</p>
+      </div>
+    </section>
+
+    <!-- SOBRE: seção semântica -->
+    <section id="sobre" class="sobre">
+      <h2>Sobre Mim</h2>
+      <p>Olá! Meu nome é <strong>Luiz Henrique Duarte Fernandes de Sousa</strong> e sou um estudante apaixonado por tecnologia e design. Tenho me dedicado a aprender desenvolvimento web com foco em HTML, CSS e JavaScript, criando sites modernos, funcionais e com boa experiência de usuário. Gosto de transformar ideias em páginas criativas e responsivas, sempre buscando evoluir em cada projeto que realizo.</p>
+    </section>
+
+    <!-- PROJETOS: container com Flexbox -->
+    <section id="projetos" class="projetos">
+      <h2>Projetos</h2>
+
+      <!-- .projetos-container usa flexbox para organizar os cards -->
+      <div class="projetos-container">
+        <!-- Cada projeto é um article - semântico 
+        <article class="projeto">
+          <img src="images/projeto01.webp" alt="Imagem do Projeto 1">
+          <h3>Site de UI/UX Design</h3>
+          <p>Criação de um site focado em apresentar conceitos de design de interface e experiência do usuário. O objetivo foi desenvolver um layout limpo e organizado, com boa hierarquia visual e fácil navegação entre as seções.</p>
+        </article>
+
+        <article class="projeto">
+          <img src="images/projeto02.webp" alt="Imagem do Projeto 2">
+          <h3>Site de Loja de Roupas</h3>
+          <p>Desenvolvimento de um site promocional para uma loja de roupas, com destaque para as ofertas da Black Friday. O projeto envolveu o uso de banners chamativos, botões interativos e layout responsivo para dispositivos móveis.</p>
+        </article>-->
+
+        <article class="projeto">
+          <!-- Exemplo com badge posicionado (mostra uso de position) -->
+          <!--<div class="badge">Mais procurado</div>-->
+          <img src="https://lh3.googleusercontent.com/pw/AP1GczPlNwFZ5R77M9hiiBkfjhRl7yuljKLfnuPQDf-1_bUWOS_qfYlBYE0Zwx_AXvmQVteGiPSqAyBuK27Ys080IacqkRp5PX6FC6Ju6TeYtd5bs-EM0qpN=w2400" alt="Imagem do Projeto 3">
+          <a href="https://github.com/luiz04151/Igreja-Teresinha.git">
+           <h3>Site da Paróquia</h3>
+        </a>
+          <p>Desenvolvimento de um site institucional para uma paróquia local, apresentando informações sobre eventos, missões e atividades da comunidade. O projeto foi criado com foco em simplicidade e acessibilidade, utilizando uma paleta de cores suaves e tipografia legível para todos os públicos.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTATO: rodapé de contato -->
+    <section id="contato" class="contato">
+      <h2>Contato</h2>
+      <p>G-mail: luiz04151@gmail.com
+        <br>
+        WhatsApp: (86) 9 9433-2326 
+        <br>
+         LinkedIn: <a href="https://www.linkedin.com/in/luiz-henriquedfs/"> linkedin.com/in/luiz-henriquedfs
+         </a>
+         
+         
+        </p>
+         
+    </section>
+  </main>
+
+  <!-- FOOTER semântico -->
+  <footer class="site-footer">
+    <p>© <span id="ano"></span> Luiz Henrique. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Botão fixo de contato: demonstra position: fixed -->
+  <a href="#contato" class="btn-contato" aria-label="Ir para contato">Contato</a>
+
+  <!-- Script pequeno para inserir o ano atual (opcional, demonstra DOM) -->
+  <script>
+  document.getElementById('ano').textContent = new Date().getFullYear();
+
+  const toggle = document.getElementById("menu-toggle");
+  const menu = document.getElementById("menu");
+
+  toggle.addEventListener("click", () => {
+    menu.classList.toggle("active");
+  });
+</script>
+
+</body>
+</html>
